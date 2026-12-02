@@ -6,12 +6,14 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV LANG=C.UTF-8
 ENV LC_ALL=C.UTF-8
 
-# Install OpenSSH server, sudo, curl, sqlite3
+# Install OpenSSH server, sudo, curl, sqlite3, git, maven
 RUN apt-get update && apt-get install -y \
     openssh-server \
     sudo \
     curl \
     sqlite3 \
+    git \
+    maven \
     && rm -rf /var/lib/apt/lists/*
 
 # Ensure Java is accessible in standard system PATH for SSH sessions

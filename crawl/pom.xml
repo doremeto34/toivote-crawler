@@ -71,7 +71,7 @@
                     </descriptorRefs>
                     <archive>
                         <manifest>
-                            <mainClass>com.Main</mainClass>
+                            <mainClass>com.ServerMain</mainClass>
                         </manifest>
                     </archive>
                     <finalName>crawl</finalName>
